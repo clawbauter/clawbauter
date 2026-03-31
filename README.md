@@ -20,3 +20,5 @@ Here are some ideas to get you started:
 の下に提供されています。
 
 このライセンスに基づき、内容を共有することはできますが、改変や二次利用は禁止されています。
+
+[![クリエイティブ・コモンズ 表示-改変禁止 4.0](https://img.shields.io/badge/License-CC_BY--ND_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nd/4.0/deed.ja)
