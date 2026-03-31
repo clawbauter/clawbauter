@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+このリポジトリの内容は、
+[クリエイティブ・コモンズ 表示-改変禁止 4.0 国際 ライセンス](https://creativecommons.org/licenses/by-nd/4.0/deed.ja)
+の下に提供されています。
+
+このライセンスに基づき、内容を共有することはできますが、改変や二次利用は禁止されています。
